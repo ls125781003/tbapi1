@@ -329,6 +329,24 @@
       }
     },
     {
+      "key": "AiZj",
+      "name": "📺爱追剧┃追剧",
+      "type": 3,
+      "api": "csp_AiZj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "NiuFan",
+      "name": "🐂牛番┃动漫",
+      "type": 3,
+      "api": "csp_NiuFan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "xifan",
       "name": "🥣稀饭┃动漫",
       "type": 3,
